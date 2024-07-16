@@ -102,6 +102,12 @@ PRODUCT_COPY_FILES += \
 # Dolby
 $(call inherit-product, hardware/dolby/dolby.mk)
 
+# Parts
+ifeq ($(TARGET_INCLUDES_DolbyVision),true)
+PRODUCT_PACKAGES += \
+    MotoParts
+endif
+
 # Board API level
 BOARD_SHIPPING_API_LEVEL := 30
 
