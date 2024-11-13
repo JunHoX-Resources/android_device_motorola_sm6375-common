@@ -197,6 +197,9 @@ ro.frp.pst=/dev/block/bootdevice/by-name/frp
 # FUSE passthrough
 persist.sys.fuse.passthrough.enable=true
 
+# Game FrameRate
+debug.graphics.game_default_frame_rate.disabled=true
+
 # Graphics
 ro.hardware.egl=adreno
 ro.hardware.vulkan=adreno
