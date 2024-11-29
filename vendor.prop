@@ -202,6 +202,7 @@ persist.sys.fuse.passthrough.enable=true
 debug.graphics.game_default_frame_rate.disabled=true
 
 # Graphics
+ro.surface_flinger.game_default_frame_rate_override=120
 ro.hardware.egl=adreno
 ro.hardware.vulkan=adreno
 ro.opengles.version=196610
