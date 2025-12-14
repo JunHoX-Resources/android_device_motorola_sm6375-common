@@ -32,6 +32,7 @@ PRODUCT_PACKAGES += \
     SettingsProviderResCommon \
     SettingsResCommon \
     SystemUIResCommon \
+    Launcher3ResCommon \
     TelephonyResCommon \
     TelephonyResProduct \
     WifiResCommon \
